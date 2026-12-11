@@ -28,6 +28,15 @@ A server admits only players on exactly its own version. If the browser shows
 - After an update, Steam may take a while to reach every player. Pull the new
   image when your players have the new version.
 
+A player told "Steam knows this server by another address than the one you
+joined" came in by an address Steam does not know the server by. Steam ties each
+player's sign-in to the address they joined, so another server cannot sign in as
+them with it. Joining from the server list, or by the server's public address,
+always matches. A proxy's or a DDoS shield's address does not, and neither does
+any address when the server's own traffic out to Steam leaves by another
+address than players reach it on. A LAN address is fine, and so is one in
+`100.64.0.0/10`, the range Tailscale hands out.
+
 ## The server lags when it is busy
 
 See [Running a busy server](performance.md): how to tell whether the machine
@@ -48,11 +57,7 @@ or its settings are the limit, and what to change.
 
 - **Steam**, always: to sign in, to check each player's ticket and to list the
   server.
-- **A crash report to the developer.** If the server crashes, a release build
-  may send one report about the crash (to PostHog, in the EU) before it exits.
-  It sends nothing during normal play and no gameplay data. Set
-  `POSTHOG_ENABLED=false` to stop it; the crash is written to the log either
-  way.
 
-Nothing else. Players connect to the server; the server does not connect to
-them.
+Nothing else: no gameplay data and no crash reports leave it (a crash is
+written to the server's log). Players connect to the server; the server does
+not connect to them.

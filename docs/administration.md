@@ -61,5 +61,9 @@ You can fix a ban by hand without the game running:
   else. A plain number is still accepted.
 - `banned_at` and `expires_at` are Unix times in seconds; `expires_at: null`
   means permanent, which is what the panel issues.
-- If the file cannot be read, the server still starts, with no bans, logs the
-  error and leaves your file as it is so you can fix it.
+- A ban that cannot be read is skipped and logged; the others still hold. If the
+  whole file cannot be read, the server still starts, with no bans, and logs the
+  error. Either way your file is left as it is so you can fix it and restart;
+  if a ban is issued first, the server moves the file aside as
+  `bans.json.unreadable-` followed by the time, and starts a fresh list, so
+  nothing in it is lost.
