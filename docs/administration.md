@@ -20,8 +20,15 @@ In game, an admin presses Escape and chooses **Admin**. The panel has:
   the panel.
 
 A kick disconnects a player, who can rejoin at once. A ban lasts across
-restarts until it is lifted. Admins cannot be banned, and nobody can kick or ban
+restarts until it is lifted, and a banned player who tries to join is shown the
+ban's reason again. Admins cannot be banned, and nobody can kick or ban
 themselves.
+
+To tell players where to contest a kick or a ban, set `ASHWEND_APPEAL_CONTACT`
+to an email address or a link, such as your Discord. A kicked or banned player
+then reads, under your reason, "To contest it, write to" that contact, with
+their SteamID64 so you can find them in the ban list and the moderation log.
+Unset, they see the reason alone.
 
 ## The files in `data`
 

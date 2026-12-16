@@ -132,6 +132,13 @@ kill loses play, and at most that much.
 Everything the server keeps is in the `data` folder: the world, the ban list and
 the moderation log. Back up that folder and you have backed up the server.
 
+## Licence
+
+Running Ashwend servers is free, for yourself, for a community or as a hosting
+company, under [the server licence](LICENSE.md). In short: do not sell anything
+that changes how the game plays, do not call your server official, and you
+answer for your server and for the data it keeps about its players.
+
 ## More
 
 - [Configuration](docs/configuration.md): every setting, Steam login tokens, LAN

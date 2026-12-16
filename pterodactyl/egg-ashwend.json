@@ -106,6 +106,16 @@
             "user_editable": true,
             "rules": "nullable|numeric|min:1",
             "field_type": "text"
+        },
+        {
+            "name": "Appeal Contact",
+            "description": "Optional. Where a player you kick or ban can contest it, an email address or a link. They see it under your reason, with their SteamID64. Empty, they see the reason alone.",
+            "env_variable": "ASHWEND_APPEAL_CONTACT",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string|max:200",
+            "field_type": "text"
         }
     ]
 }

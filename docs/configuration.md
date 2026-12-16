@@ -11,6 +11,7 @@ recreate the container for it to take effect.
 | `ASHWEND_MAX_PLAYERS` | `50` | The most players online at once, also shown in the browser. Admins bypass it, and a player who already has a body in the world can always come back to it, so the count can briefly go over. `0` means no limit. |
 | `ASHWEND_SEED` | random | The seed of a **new** world. Has no effect on a world that already exists. The log records the seed every new world was made from, so you can make the same map again elsewhere. |
 | `ASHWEND_WIPE_DAYS` | `30` | How many days of server running time a new world lasts. See [the wipe cycle](wipe-cycle.md). |
+| `ASHWEND_APPEAL_CONTACT` | unset | Where a player you kick or ban can contest it: an email address or a link. They see it under your reason, with their SteamID64. Unset, they see the reason alone. See [Administration](administration.md). |
 | `ASHWEND_VAC` | `1` | `0` runs without VAC. Steam tickets and game ownership are still checked. |
 | `ASHWEND_GSLT` | unset | An optional Game Server Login Token. See below. |
 | `ASHWEND_AUTH` | `steam` | `no-auth` turns off Steam sign-in checks entirely. For a private LAN only, see below. |
