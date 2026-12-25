@@ -20,8 +20,9 @@ can respawn into that world.
 Shortly after the impact the server disconnects everyone with "The world has
 ended. A new one has begun on this server.", starts the next world in place with
 a new seed and writes it over `world.save`. Your admins and bans carry over;
-nothing else does. The process, the port and the listing stay, and players
-rejoin as usual. You do not need to do anything.
+nothing else does. The process, the port and the listing stay. Players who
+waited the end out are taken to the new world within a few seconds, and everyone
+else rejoins as usual. You do not need to do anything.
 
 ## The length is fixed for a world's life
 
